@@ -1,5 +1,49 @@
 [
   {
+    "title": "AIにズルができる抜け道を用意しただけで難しい仕事を早々に諦めるようになることが判明",
+    "link": "https://gigazine.net/news/20261129-ai-shortcut/",
+    "published": "Sun, 29 Nov 2026 19:30:00 +0900",
+    "keywords": [
+      "AIモデル"
+    ],
+    "source": "GIGAZINE",
+    "detected_at": "2026-11-29 20:16:48",
+    "ai_summary": null
+  },
+  {
+    "title": "TSMC’s Active Local Silicon Interconnect Patent Could Reshape Advanced Packaging and HBM Integration",
+    "link": "https://semiwiki.com/semiconductor-manufacturers/tsmc/376959-tsmcs-active-local-silicon-interconnect-patent-could-reshape-advanced-packaging-and-hbm-integration/",
+    "published": "Sun, 29 Nov 2026 18:00:57 +0000",
+    "keywords": [
+      "HBM"
+    ],
+    "source": "SemiWiki",
+    "detected_at": "2026-11-29 20:16:49",
+    "ai_summary": null
+  },
+  {
+    "title": "世界各地で建設進む「AIデータセンター」、消費電力や発熱量の大きさが課題",
+    "link": "https://xtech.nikkei.com/atcl/nxt/column/18/01679/110400310/",
+    "published": "",
+    "keywords": [
+      "データセンター"
+    ],
+    "source": "全記事新着 - 日経クロステック",
+    "detected_at": "2026-11-29 20:16:54",
+    "ai_summary": null
+  },
+  {
+    "title": "データセンター業界の新潮流「スケールアクロス」、土地・電力不足解決の切り札に",
+    "link": "https://xtech.nikkei.com/atcl/nxt/column/18/00138/112602155/",
+    "published": "",
+    "keywords": [
+      "データセンター"
+    ],
+    "source": "全記事新着 - 日経クロステック",
+    "detected_at": "2026-11-29 20:16:54",
+    "ai_summary": null
+  },
+  {
     "title": "「AI関連の需要強い」京セラ　5年で設備投資9000億円、データセンター需要狙う",
     "link": "https://www.itmedia.co.jp/news/article/2611/27/2000003521/",
     "published": "Fri, 27 Nov 2026 16:19:56 +0900",
