@@ -1,5 +1,50 @@
 [
   {
+    "title": "NGK、半導体製造装置向け部品増産へ　国内外に新工場、計2千億円",
+    "link": "http://www.asahi.com/articles/ASVD12DJDVD1ULFA00ZM.html?ref=rss",
+    "published": "",
+    "keywords": [
+      "半導体製造装置"
+    ],
+    "source": "朝日新聞",
+    "detected_at": "2026-12-01 09:44:37",
+    "ai_summary": null
+  },
+  {
+    "title": "Anthropicが次世代AIの学習を6週間以上延期＆ダリオ・アモデイCEOが「AIを安全に開発するための5大原則」を提示",
+    "link": "https://gigazine.net/news/20261201-anthropic-dario-amodei-principles/",
+    "published": "Tue, 01 Dec 2026 14:05:00 +0900",
+    "keywords": [
+      "AIモデル"
+    ],
+    "source": "GIGAZINE",
+    "detected_at": "2026-12-01 09:44:37",
+    "ai_summary": null
+  },
+  {
+    "title": "AIモデル検閲解除ツール「Heretic」の開発者が自宅で死亡しているのが発見される",
+    "link": "https://gigazine.net/news/20261201-heretic-developer-found-inside-locked-room/",
+    "published": "Tue, 01 Dec 2026 12:23:00 +0900",
+    "keywords": [
+      "AIモデル"
+    ],
+    "source": "GIGAZINE",
+    "detected_at": "2026-12-01 09:44:37",
+    "ai_summary": null
+  },
+  {
+    "title": "Chip Industry Technical Paper Roundup: Dec. 1",
+    "link": "https://semiengineering.com/chip-industry-technical-paper-roundup-dec-1/",
+    "published": "Tue, 01 Dec 2026 08:01:06 +0000",
+    "keywords": [
+      "EUV",
+      "HBM"
+    ],
+    "source": "Semiconductor Engineering",
+    "detected_at": "2026-12-01 09:44:39",
+    "ai_summary": null
+  },
+  {
     "title": "Google、検索履歴のAI学習利用を拒否可能に　履歴保存は維持",
     "link": "https://www.itmedia.co.jp/news/article/2612/01/2000003580/",
     "published": "Tue, 01 Dec 2026 07:52:34 +0900",
