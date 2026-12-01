@@ -1,5 +1,116 @@
 [
   {
+    "title": "Google、検索履歴のAI学習利用を拒否可能に　履歴保存は維持",
+    "link": "https://www.itmedia.co.jp/news/article/2612/01/2000003580/",
+    "published": "Tue, 01 Dec 2026 07:52:34 +0900",
+    "keywords": [
+      "AIモデル"
+    ],
+    "source": "ITmedia NEWS 最新記事一覧",
+    "detected_at": "2026-12-01 01:38:28",
+    "ai_summary": null
+  },
+  {
+    "title": "AnthropicのアモデイCEO、次期モデルの事前学習を少なくとも6週間延期　暗号解読のうわさが広がる中で",
+    "link": "https://www.itmedia.co.jp/news/article/2612/01/2000003577/",
+    "published": "Tue, 01 Dec 2026 06:45:54 +0900",
+    "keywords": [
+      "AIモデル",
+      "AI規制"
+    ],
+    "source": "ITmedia NEWS 最新記事一覧",
+    "detected_at": "2026-12-01 01:38:28",
+    "ai_summary": null
+  },
+  {
+    "title": "Claudeを使ってアマチュア天文家が「準惑星候補の天体」を発見",
+    "link": "https://gigazine.net/news/20261130-amateur-astronomers-ai-dwarf-planet/",
+    "published": "Mon, 30 Nov 2026 21:00:00 +0900",
+    "keywords": [
+      "AIモデル"
+    ],
+    "source": "GIGAZINE",
+    "detected_at": "2026-12-01 01:38:28",
+    "ai_summary": null
+  },
+  {
+    "title": "AIモデルの無検閲版を作るツール「Heretic」が開発停止しオリジナル開発者が別れを告げる",
+    "link": "https://gigazine.net/news/20261130-heretic-end/",
+    "published": "Mon, 30 Nov 2026 16:40:00 +0900",
+    "keywords": [
+      "AIモデル"
+    ],
+    "source": "GIGAZINE",
+    "detected_at": "2026-12-01 01:38:28",
+    "ai_summary": null
+  },
+  {
+    "title": "Coarse-Grained Data Access In 3D-Stacked HBM-On-GPU With Fine-Pitch TSVs (imec, SK hynix)",
+    "link": "https://semiengineering.com/coarse-grained-data-access-in-3d-stacked-hbm-on-gpu-with-fine-pitch-tsvs-imec-sk-hynix/",
+    "published": "Mon, 30 Nov 2026 21:57:15 +0000",
+    "keywords": [
+      "HBM"
+    ],
+    "source": "Semiconductor Engineering",
+    "detected_at": "2026-12-01 01:38:30",
+    "ai_summary": null
+  },
+  {
+    "title": "Optical Analysis Of Masks And Mirrors For Beyond-EUV Lithography",
+    "link": "https://semiengineering.com/optical-analysis-of-masks-and-mirrors-for-beyond-euv-lithography/",
+    "published": "Mon, 30 Nov 2026 21:40:51 +0000",
+    "keywords": [
+      "EUV"
+    ],
+    "source": "Semiconductor Engineering",
+    "detected_at": "2026-12-01 01:38:30",
+    "ai_summary": null
+  },
+  {
+    "title": "「PMC」復活へ、Microchipが27年4月にデータセンター事業分離",
+    "link": "https://eetimes.itmedia.co.jp/ee/articles/2611/30/news080.html",
+    "published": "Tue, 01 Dec 2026 09:30:00 +0900",
+    "keywords": [
+      "データセンター"
+    ],
+    "source": "EE Times Japan 最新記事一覧",
+    "detected_at": "2026-12-01 01:38:30",
+    "ai_summary": null
+  },
+  {
+    "title": "「平ら」かつ「ぐちゃぐちゃ」な構造　スループット33％向上、ルーター69％減",
+    "link": "https://xtech.nikkei.com/atcl/nxt/mag/nnw/18/111700261/111700001/",
+    "published": "",
+    "keywords": [
+      "データセンター"
+    ],
+    "source": "全記事新着 - 日経クロステック",
+    "detected_at": "2026-12-01 01:38:34",
+    "ai_summary": null
+  },
+  {
+    "title": "電気・配管工事の技能者不足が顕著、DC特需で一般建築にしわ寄せも",
+    "link": "https://xtech.nikkei.com/atcl/nxt/column/18/03212/112000007/",
+    "published": "",
+    "keywords": [
+      "データセンター"
+    ],
+    "source": "全記事新着 - 日経クロステック",
+    "detected_at": "2026-12-01 01:38:34",
+    "ai_summary": null
+  },
+  {
+    "title": "安く・速く・正確に　ナウキャスト、ローカルLLMは外部比最大98％安と試算",
+    "link": "https://xtech.nikkei.com/atcl/nxt/column/18/03837/112700003/",
+    "published": "",
+    "keywords": [
+      "AIモデル"
+    ],
+    "source": "全記事新着 - 日経クロステック",
+    "detected_at": "2026-12-01 01:38:34",
+    "ai_summary": null
+  },
+  {
     "title": "NVIDIAの高性能半導体がアリス・フアンとMegaspeedに関連する上海のデータセンターに搭載されていたことが判明",
     "link": "https://gigazine.net/news/20261130-chinese-company-nvidia/",
     "published": "Mon, 30 Nov 2026 14:33:00 +0900",
