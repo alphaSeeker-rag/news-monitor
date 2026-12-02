@@ -1,5 +1,149 @@
 [
   {
+    "title": "Amazon、1.1兆パラメータのオープンウェイトモデル「Ergo」公開　商用利用可、コーディングやAIエージェント向け",
+    "link": "https://www.itmedia.co.jp/news/article/2612/02/2000003627/",
+    "published": "Wed, 02 Dec 2026 11:40:52 +0900",
+    "keywords": [
+      "AIモデル"
+    ],
+    "source": "ITmedia NEWS 最新記事一覧",
+    "detected_at": "2026-12-02 10:34:49",
+    "ai_summary": null
+  },
+  {
+    "title": "NVIDIA、宇宙データセンター向け基盤「Kyber Galaxy」発表　SpaceXと共同設計",
+    "link": "https://www.itmedia.co.jp/news/article/2612/02/2000003621/",
+    "published": "Wed, 02 Dec 2026 10:23:25 +0900",
+    "keywords": [
+      "データセンター"
+    ],
+    "source": "ITmedia NEWS 最新記事一覧",
+    "detected_at": "2026-12-02 10:34:49",
+    "ai_summary": null
+  },
+  {
+    "title": "AIデータセンター、電力網に早期接続　発電所エリアに誘導も　政府",
+    "link": "http://www.asahi.com/articles/ASVD22QR0VD2ULFA01LM.html?ref=rss",
+    "published": "",
+    "keywords": [
+      "データセンター"
+    ],
+    "source": "朝日新聞",
+    "detected_at": "2026-12-02 10:34:50",
+    "ai_summary": null
+  },
+  {
+    "title": "世界初の無料・データセンター不要・100％オープンなAIを構築する「CrowdGPT」、みんなのPCでアプリを実行してAIモデルの精度向上",
+    "link": "https://gigazine.net/news/20261202-crowdgpt/",
+    "published": "Wed, 02 Dec 2026 18:05:00 +0900",
+    "keywords": [
+      "データセンター",
+      "AIモデル"
+    ],
+    "source": "GIGAZINE",
+    "detected_at": "2026-12-02 10:34:50",
+    "ai_summary": null
+  },
+  {
+    "title": "候補となる治療法に対する細胞の反応を予測するオープンウェイトAIモデル「CellGemma」をGoogle DeepMindがリリース、甲状腺がん細胞の除去に成功",
+    "link": "https://gigazine.net/news/20261202-google-deepmind-cellgemma/",
+    "published": "Wed, 02 Dec 2026 15:51:00 +0900",
+    "keywords": [
+      "AIモデル"
+    ],
+    "source": "GIGAZINE",
+    "detected_at": "2026-12-02 10:34:50",
+    "ai_summary": null
+  },
+  {
+    "title": "Megaspeedが輸出規制対象のNVIDIA製ハードウェアに関する110件の契約承認で約2兆円を計上していたことが内部文書から判明、Alibabaも関与か",
+    "link": "https://gigazine.net/news/20261202-megaspeed-internal-documents/",
+    "published": "Wed, 02 Dec 2026 15:10:00 +0900",
+    "keywords": [
+      "データセンター"
+    ],
+    "source": "GIGAZINE",
+    "detected_at": "2026-12-02 10:34:50",
+    "ai_summary": null
+  },
+  {
+    "title": "NVIDIAが処理速度5倍の次世代オープンウェイトAIモデル「Nemotron 4 Super」発表、さらに初の意思決定モデル「Nemotron 3.5 Decision」や表形式データの予測を行う「NVIDIA Kumo」などローカルAIモデルを続々発表",
+    "link": "https://gigazine.net/news/20261202-nvidia-nemotron-4-super/",
+    "published": "Wed, 02 Dec 2026 13:50:00 +0900",
+    "keywords": [
+      "AIモデル"
+    ],
+    "source": "GIGAZINE",
+    "detected_at": "2026-12-02 10:34:50",
+    "ai_summary": null
+  },
+  {
+    "title": "爆速でAIモデルを動かす専用システム「Trainium3SR」をAmazonが発表、AIモデル「Ergo」で毎秒最大2200トークンの処理能力を実現",
+    "link": "https://gigazine.net/news/20261202-amazon-trainium-3sr/",
+    "published": "Wed, 02 Dec 2026 13:22:00 +0900",
+    "keywords": [
+      "AIモデル"
+    ],
+    "source": "GIGAZINE",
+    "detected_at": "2026-12-02 10:34:50",
+    "ai_summary": null
+  },
+  {
+    "title": "NVIDIAがSpaceXと共同で宇宙データセンター向けのAIコンピューティング基盤「Kyber Galaxy」を発表",
+    "link": "https://gigazine.net/news/20261202-nvidia-space-computing-kyber-galaxy/",
+    "published": "Wed, 02 Dec 2026 12:23:00 +0900",
+    "keywords": [
+      "データセンター"
+    ],
+    "source": "GIGAZINE",
+    "detected_at": "2026-12-02 10:34:50",
+    "ai_summary": null
+  },
+  {
+    "title": "Amazonが1兆1000億パラメーターのオープンウェイトAIモデル「Ergo」を発表、毎秒2200トークンの高速生成も可能",
+    "link": "https://gigazine.net/news/20261202-amazon-ergo/",
+    "published": "Wed, 02 Dec 2026 12:15:00 +0900",
+    "keywords": [
+      "AIモデル"
+    ],
+    "source": "GIGAZINE",
+    "detected_at": "2026-12-02 10:34:50",
+    "ai_summary": null
+  },
+  {
+    "title": "半導体の対中規制、次の焦点は「歩留まり」か　米MATCH法案の波紋",
+    "link": "https://eetimes.itmedia.co.jp/ee/articles/2612/02/news061.html",
+    "published": "Wed, 02 Dec 2026 11:00:00 +0900",
+    "keywords": [
+      "半導体製造装置"
+    ],
+    "source": "EE Times Japan 最新記事一覧",
+    "detected_at": "2026-12-02 10:34:53",
+    "ai_summary": null
+  },
+  {
+    "title": "FirstEnergy Ohio defends rate hikes ahead of public hearings",
+    "link": "https://www.utilitydive.com/news/firstenergy-ohio-defends-rate-hike-request-ahead-of-public-hearings/875985/",
+    "published": "Tue, 01 Dec 2026 09:11:45 -0500",
+    "keywords": [
+      "HBM"
+    ],
+    "source": "Utility Dive - Latest News",
+    "detected_at": "2026-12-02 10:34:54",
+    "ai_summary": null
+  },
+  {
+    "title": "AT＆TはAIコストを最大9割減、ルーティング基盤を開発　Stripeは1兆円買収",
+    "link": "https://xtech.nikkei.com/atcl/nxt/column/18/03837/112600001/",
+    "published": "",
+    "keywords": [
+      "AIモデル"
+    ],
+    "source": "全記事新着 - 日経クロステック",
+    "detected_at": "2026-12-02 10:34:56",
+    "ai_summary": null
+  },
+  {
     "title": "「Gemini 4 Neon」が好調なGoogleがAIモデルへの支出額でAnthropicを抜きOpenRouterで首位に",
     "link": "https://gigazine.net/news/20261201-google-overtook-anthropic/",
     "published": "Tue, 01 Dec 2026 19:15:00 +0900",
