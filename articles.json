@@ -1,5 +1,61 @@
 [
   {
+    "title": "AIエージェントの利用コストを最大約92％削減できた4つの方法についてOpenRouterが実測データを公開",
+    "link": "https://gigazine.net/news/20261203-how-to-reduce-token-usage/",
+    "published": "Thu, 03 Dec 2026 21:40:00 +0900",
+    "keywords": [
+      "AIモデル"
+    ],
+    "source": "GIGAZINE",
+    "detected_at": "2026-12-03 14:53:12",
+    "ai_summary": null
+  },
+  {
+    "title": "わずか40億パラメーターで100倍規模の大型AIモデルに匹敵する調査能力を備えた「DR Tulu 2」が登場",
+    "link": "https://gigazine.net/news/20261203-ai2-dr-tulu-2/",
+    "published": "Thu, 03 Dec 2026 14:30:00 +0900",
+    "keywords": [
+      "AIモデル"
+    ],
+    "source": "GIGAZINE",
+    "detected_at": "2026-12-03 14:53:12",
+    "ai_summary": null
+  },
+  {
+    "title": "Netflixが低品質な映像を映画制作レベルの4K・16bit HDR映像に変換するAI「GlowNet」を開発",
+    "link": "https://gigazine.net/news/20261203-netflix-glownet/",
+    "published": "Thu, 03 Dec 2026 13:38:00 +0900",
+    "keywords": [
+      "AIモデル"
+    ],
+    "source": "GIGAZINE",
+    "detected_at": "2026-12-03 14:53:12",
+    "ai_summary": null
+  },
+  {
+    "title": "リーマン予想を解いた者に100万ドルを約束していたクレイ数学研究所はAnthropicのアルポゲ氏に賞金を授与するかどうか検討中",
+    "link": "https://gigazine.net/news/20261203-riemann-hypothesis-prize/",
+    "published": "Thu, 03 Dec 2026 12:50:00 +0900",
+    "keywords": [
+      "AIモデル"
+    ],
+    "source": "GIGAZINE",
+    "detected_at": "2026-12-03 14:53:12",
+    "ai_summary": null
+  },
+  {
+    "title": "AWSがAnthropicやOpenAIのAIモデルをオンプレミスで提供開始、自社のデータセンター内で最先端AIを実行可能に",
+    "link": "https://gigazine.net/news/20261203-anthropic-openai-aws-ai-factories/",
+    "published": "Thu, 03 Dec 2026 12:31:00 +0900",
+    "keywords": [
+      "データセンター",
+      "AIモデル"
+    ],
+    "source": "GIGAZINE",
+    "detected_at": "2026-12-03 14:53:12",
+    "ai_summary": null
+  },
+  {
     "title": "高性能GPUを搭載したPC1台で複数人がローカルAIを使えるように「Open WebUI」を設定してみた",
     "link": "https://gigazine.net/news/20261202-open-webui-multi-user/",
     "published": "Wed, 02 Dec 2026 22:25:00 +0900",
