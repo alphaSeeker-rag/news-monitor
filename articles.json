@@ -1,5 +1,60 @@
 [
   {
+    "title": "Building A Stronger Foundation For Chiplet Innovation With UCIe 4.0",
+    "link": "https://semiengineering.com/building-a-stronger-foundation-for-chiplet-innovation-with-ucie-4-0/",
+    "published": "Thu, 03 Dec 2026 08:04:06 +0000",
+    "keywords": [
+      "UCIe"
+    ],
+    "source": "Semiconductor Engineering",
+    "detected_at": "2026-12-03 20:52:26",
+    "ai_summary": null
+  },
+  {
+    "title": "Verifying UCIe.mem: A Scalable Framework For Chiplet-Based Compute And Memory Systems",
+    "link": "https://semiengineering.com/verifying-ucie-mem-a-scalable-framework-for-chiplet-based-compute-and-memory-systems/",
+    "published": "Thu, 03 Dec 2026 08:01:51 +0000",
+    "keywords": [
+      "UCIe"
+    ],
+    "source": "Semiconductor Engineering",
+    "detected_at": "2026-12-03 20:52:26",
+    "ai_summary": null
+  },
+  {
+    "title": "Elon Musk wants 100 ASML EUV lithography machines at Texas TeraFab by end of decade – report",
+    "link": "https://www.datacenterdynamics.com/en/news/elon-musk-wants-100-asml-euv-lithography-machines-at-texas-terafab-by-end-of-decade-report/",
+    "published": "Thu, 03 Dec 2026 16:00:34 +0000",
+    "keywords": [
+      "EUV"
+    ],
+    "source": "DCD",
+    "detected_at": "2026-12-03 20:52:28",
+    "ai_summary": null
+  },
+  {
+    "title": "インテルとAMD、推論向けでアーム陣営警戒　AIモデル最適化処理を共通化",
+    "link": "https://xtech.nikkei.com/atcl/nxt/column/18/00001/12177/",
+    "published": "",
+    "keywords": [
+      "AIモデル"
+    ],
+    "source": "全記事新着 - 日経クロステック",
+    "detected_at": "2026-12-03 20:52:33",
+    "ai_summary": null
+  },
+  {
+    "title": "AWSがオープンウエートのAIモデル「Ergo」発表、GPT-6 Cyberも利用可能に",
+    "link": "https://xtech.nikkei.com/atcl/nxt/column/18/03840/120300004/",
+    "published": "",
+    "keywords": [
+      "AIモデル"
+    ],
+    "source": "全記事新着 - 日経クロステック",
+    "detected_at": "2026-12-03 20:52:33",
+    "ai_summary": null
+  },
+  {
     "title": "AIエージェントの利用コストを最大約92％削減できた4つの方法についてOpenRouterが実測データを公開",
     "link": "https://gigazine.net/news/20261203-how-to-reduce-token-usage/",
     "published": "Thu, 03 Dec 2026 21:40:00 +0900",
