@@ -1,5 +1,83 @@
 [
   {
+    "title": "OpenAI、AIのアライメントを測る3つの手法を解説　AIがテストを見抜く問題も",
+    "link": "https://www.itmedia.co.jp/news/article/2612/04/2000003714/",
+    "published": "Fri, 04 Dec 2026 10:47:40 +0900",
+    "keywords": [
+      "AIモデル"
+    ],
+    "source": "ITmedia NEWS 最新記事一覧",
+    "detected_at": "2026-12-04 10:31:15",
+    "ai_summary": null
+  },
+  {
+    "title": "自社データセンターでClaudeやChatGPTを運用可能に　「AWS AI Factories」がサービス拡充へ",
+    "link": "https://www.itmedia.co.jp/news/article/2612/04/2000003713/",
+    "published": "Fri, 04 Dec 2026 10:41:06 +0900",
+    "keywords": [
+      "データセンター",
+      "AIモデル"
+    ],
+    "source": "ITmedia NEWS 最新記事一覧",
+    "detected_at": "2026-12-04 10:31:15",
+    "ai_summary": null
+  },
+  {
+    "title": "オープンウェイトのAIモデルは最先端の非公開モデルからどれぐらい遅れているのか？",
+    "link": "https://gigazine.net/news/20261204-open-weight-model-score/",
+    "published": "Fri, 04 Dec 2026 19:00:00 +0900",
+    "keywords": [
+      "AIモデル"
+    ],
+    "source": "GIGAZINE",
+    "detected_at": "2026-12-04 10:31:16",
+    "ai_summary": null
+  },
+  {
+    "title": "AIの性能や利用料金を比較して最適なモデルを自動選択するオープンソースのAIルーティングシステム「Tokedex」が登場",
+    "link": "https://gigazine.net/news/20261204-tokedex-multi-provider-token-router/",
+    "published": "Fri, 04 Dec 2026 15:30:00 +0900",
+    "keywords": [
+      "AIモデル"
+    ],
+    "source": "GIGAZINE",
+    "detected_at": "2026-12-04 10:31:16",
+    "ai_summary": null
+  },
+  {
+    "title": "ローカルで動く高性能AI「Qwen4-35B-A3B」が登場、Qwen3.8-Flash-Nextと同等性能",
+    "link": "https://gigazine.net/news/20261204-qwen4-35b-a3b/",
+    "published": "Fri, 04 Dec 2026 12:53:00 +0900",
+    "keywords": [
+      "AIモデル"
+    ],
+    "source": "GIGAZINE",
+    "detected_at": "2026-12-04 10:31:16",
+    "ai_summary": null
+  },
+  {
+    "title": "総パラメーター数2兆7400億の巨大AIモデル「MiniMax-M4」が登場、中国製AIチップでNVIDIA製チップを使う競合AIの3倍の処理量を達成",
+    "link": "https://gigazine.net/news/20261204-minimax-m4/",
+    "published": "Fri, 04 Dec 2026 11:50:00 +0900",
+    "keywords": [
+      "AIモデル"
+    ],
+    "source": "GIGAZINE",
+    "detected_at": "2026-12-04 10:31:16",
+    "ai_summary": null
+  },
+  {
+    "title": "Chip Industry Week In Review",
+    "link": "https://semiengineering.com/chip-industry-week-in-review-166/",
+    "published": "Fri, 04 Dec 2026 08:01:46 +0000",
+    "keywords": [
+      "EUV"
+    ],
+    "source": "Semiconductor Engineering",
+    "detected_at": "2026-12-04 10:31:18",
+    "ai_summary": null
+  },
+  {
     "title": "AIチップのコスパを分析　グーグルがエヌビディアをリード",
     "link": "https://xtech.nikkei.com/atcl/nxt/mag/nc/18/052100111/113000192/",
     "published": "",
