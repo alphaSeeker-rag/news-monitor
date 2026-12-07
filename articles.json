@@ -1,5 +1,49 @@
 [
   {
+    "title": "AIモデル検閲解除ツール「Heretic」の開発は今後も続く",
+    "link": "https://gigazine.net/news/20261207-heretic-continue/",
+    "published": "Mon, 07 Dec 2026 13:51:00 +0900",
+    "keywords": [
+      "AIモデル"
+    ],
+    "source": "GIGAZINE",
+    "detected_at": "2026-12-07 06:00:14",
+    "ai_summary": null
+  },
+  {
+    "title": "日本のデータセンターに約3兆円を投資するとオーストラリアのAirTrunkが発表、東京・大阪をはじめ各地に約900MWの容量を確保",
+    "link": "https://gigazine.net/news/20261207-airtrunk-invest-3t-yen-japan/",
+    "published": "Mon, 07 Dec 2026 12:51:00 +0900",
+    "keywords": [
+      "データセンター"
+    ],
+    "source": "GIGAZINE",
+    "detected_at": "2026-12-07 06:00:14",
+    "ai_summary": null
+  },
+  {
+    "title": "Anthropicが未公開モデル3種を含む歴代AIモデルの開発進行度をOpenAIの要求に応じて公開＆「パープレキシティ」を指標として使うことの問題点も指摘",
+    "link": "https://gigazine.net/news/20261207-anthropic-perplexity-pretraining-loss/",
+    "published": "Mon, 07 Dec 2026 11:55:00 +0900",
+    "keywords": [
+      "AIモデル"
+    ],
+    "source": "GIGAZINE",
+    "detected_at": "2026-12-07 06:00:14",
+    "ai_summary": null
+  },
+  {
+    "title": "富士通がLLM新構造、サーバー構築時GPUを10分の1に　ソブリンAI強化へ",
+    "link": "https://xtech.nikkei.com/atcl/nxt/column/18/00001/12216/",
+    "published": "",
+    "keywords": [
+      "ソブリンAI"
+    ],
+    "source": "全記事新着 - 日経クロステック",
+    "detected_at": "2026-12-07 06:00:21",
+    "ai_summary": null
+  },
+  {
     "title": "キオクシア　AIの高精度視覚認識と説明可能性を両立する新技術",
     "link": "https://eetimes.itmedia.co.jp/ee/articles/2612/07/news041.html",
     "published": "Mon, 07 Dec 2026 09:00:00 +0900",
