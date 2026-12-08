@@ -1,5 +1,71 @@
 [
   {
+    "title": "Cygames「ウマ娘」「グラブル」などメンテで緊急停止　サーバ管理会社への不正アクセスで",
+    "link": "https://www.itmedia.co.jp/news/article/2612/08/2000003803/",
+    "published": "Tue, 08 Dec 2026 07:38:55 +0900",
+    "keywords": [
+      "データセンター"
+    ],
+    "source": "ITmedia NEWS 最新記事一覧",
+    "detected_at": "2026-12-08 01:43:57",
+    "ai_summary": null
+  },
+  {
+    "title": "データセンター増設「スピード鈍る」と大阪ガス社長　電源整備が壁に",
+    "link": "http://www.asahi.com/articles/ASVD72VW2VD7PLFA00DM.html?ref=rss",
+    "published": "",
+    "keywords": [
+      "データセンター"
+    ],
+    "source": "朝日新聞",
+    "detected_at": "2026-12-08 01:43:58",
+    "ai_summary": null
+  },
+  {
+    "title": "Androidを自動操作するAIモデル「Sico-GUI」をMicrosoftが公開、操作経験を学習データに変えて性能を向上",
+    "link": "https://gigazine.net/news/20261207-microsoft-sico-gui/",
+    "published": "Mon, 07 Dec 2026 15:30:00 +0900",
+    "keywords": [
+      "AIモデル"
+    ],
+    "source": "GIGAZINE",
+    "detected_at": "2026-12-08 01:43:58",
+    "ai_summary": null
+  },
+  {
+    "title": "半導体装置世界販売額、3四半期連続で過去最高　日本だけ前期比減",
+    "link": "https://eetimes.itmedia.co.jp/ee/articles/2612/07/news040.html",
+    "published": "Mon, 07 Dec 2026 15:30:00 +0900",
+    "keywords": [
+      "半導体製造装置"
+    ],
+    "source": "EE Times Japan 最新記事一覧",
+    "detected_at": "2026-12-08 01:44:01",
+    "ai_summary": null
+  },
+  {
+    "title": "Texas has a plan to commercialize advanced nuclear",
+    "link": "https://www.utilitydive.com/news/texas-agency-strategic-plan-commercializing-advanced-nuclear/876569/",
+    "published": "Mon, 07 Dec 2026 11:15:05 -0500",
+    "keywords": [
+      "HBM"
+    ],
+    "source": "Utility Dive - Latest News",
+    "detected_at": "2026-12-08 01:44:03",
+    "ai_summary": null
+  },
+  {
+    "title": "村田製作所･中島社長が明かす神田でエヌビディアCEOと飲んだ夜､そして｢1兆円のMLCC投資｣の先に秘める成長戦略 | ビジネス | 東洋経済オンライン",
+    "link": "https://toyokeizai.net/articles/-/966752?utm_source=rss&utm_medium=http&utm_campaign=link_back",
+    "published": "Tue, 08 Dec 2026 06:00:00 +0900",
+    "keywords": [
+      "データセンター"
+    ],
+    "source": "東洋経済オンライン",
+    "detected_at": "2026-12-08 01:44:06",
+    "ai_summary": null
+  },
+  {
     "title": "AIモデル検閲解除ツール「Heretic」の開発は今後も続く",
     "link": "https://gigazine.net/news/20261207-heretic-continue/",
     "published": "Mon, 07 Dec 2026 13:51:00 +0900",
