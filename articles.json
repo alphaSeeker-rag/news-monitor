@@ -1,5 +1,60 @@
 [
   {
+    "title": "Microsoft、最先端AIの公開前の政府審査義務化を提言　2027年上半期の法制化を要請",
+    "link": "https://www.itmedia.co.jp/news/article/2612/09/2000003848/",
+    "published": "Wed, 09 Dec 2026 06:53:09 +0900",
+    "keywords": [
+      "AIモデル"
+    ],
+    "source": "ITmedia NEWS 最新記事一覧",
+    "detected_at": "2026-12-08 23:24:45",
+    "ai_summary": null
+  },
+  {
+    "title": "動画生成AIは高額なモデルほど高性能なのか？28種類のモデルの料金と実際の生成結果をOpenRouterが比較",
+    "link": "https://gigazine.net/news/20261208-openrouter-movie-generative-ai/",
+    "published": "Tue, 08 Dec 2026 20:00:00 +0900",
+    "keywords": [
+      "AIモデル"
+    ],
+    "source": "GIGAZINE",
+    "detected_at": "2026-12-08 23:24:46",
+    "ai_summary": null
+  },
+  {
+    "title": "WEBINAR: Can an Organic Interposer Pass 32 GT/s UCIe?",
+    "link": "https://semiwiki.com/eda/keysight-eda/377053-webinar-can-an-organic-interposer-pass-32-gt-s-ucie/",
+    "published": "Tue, 08 Dec 2026 14:00:47 +0000",
+    "keywords": [
+      "UCIe"
+    ],
+    "source": "SemiWiki",
+    "detected_at": "2026-12-08 23:24:47",
+    "ai_summary": null
+  },
+  {
+    "title": "セミコンジャパン開幕、半導体後工程に脚光　ガラスコア基板の量産近づく",
+    "link": "https://xtech.nikkei.com/atcl/nxt/column/18/03836/120300004/",
+    "published": "",
+    "keywords": [
+      "半導体製造装置"
+    ],
+    "source": "全記事新着 - 日経クロステック",
+    "detected_at": "2026-12-08 23:24:53",
+    "ai_summary": null
+  },
+  {
+    "title": "コーニング幹部、光ファイバー「AI・光電融合で需要底堅い」　日本も開拓",
+    "link": "https://xtech.nikkei.com/atcl/nxt/column/18/03627/112500048/",
+    "published": "",
+    "keywords": [
+      "データセンター"
+    ],
+    "source": "全記事新着 - 日経クロステック",
+    "detected_at": "2026-12-08 23:24:53",
+    "ai_summary": null
+  },
+  {
     "title": "NVIDIAのGPUを中国企業が手に入れるため「東南アジア」が抜け穴に、85カ所の大規模データセンターのうち29カ所以上が中国資本または中国の顧客に関連",
     "link": "https://gigazine.net/news/20261208-how-china-exploited-nvidia-ai-chips/",
     "published": "Tue, 08 Dec 2026 14:36:00 +0900",
