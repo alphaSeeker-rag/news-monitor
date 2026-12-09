@@ -1,5 +1,93 @@
 [
   {
+    "title": "Google、画像生成AI「Nano Banana 3」発表　無料ユーザーも利用可能",
+    "link": "https://www.itmedia.co.jp/news/article/2612/09/2000003851/",
+    "published": "Wed, 09 Dec 2026 08:45:00 +0900",
+    "keywords": [
+      "AIモデル"
+    ],
+    "source": "ITmedia NEWS 最新記事一覧",
+    "detected_at": "2026-12-09 05:19:48",
+    "ai_summary": null
+  },
+  {
+    "title": "マイクロソフト、半年以内のAI規制要望　「人の制御逃れつつある」",
+    "link": "http://www.asahi.com/articles/ASVD9130YVD9UHBI004M.html?ref=rss",
+    "published": "",
+    "keywords": [
+      "AI規制"
+    ],
+    "source": "朝日新聞",
+    "detected_at": "2026-12-09 05:19:49",
+    "ai_summary": null
+  },
+  {
+    "title": "OpenAIのAIモデルが「訓練中の自分の行動が将来のモデルにどう影響するか」について推論するケースが見つかる",
+    "link": "https://gigazine.net/news/20261209-update-aware-reasoning-internal-openai-model/",
+    "published": "Wed, 09 Dec 2026 13:31:00 +0900",
+    "keywords": [
+      "AIモデル"
+    ],
+    "source": "GIGAZINE",
+    "detected_at": "2026-12-09 05:19:49",
+    "ai_summary": null
+  },
+  {
+    "title": "ニューヨーク・タイムズがGrokの著作権侵害でSpaceXを提訴",
+    "link": "https://gigazine.net/news/20261209-new-york-times-grok/",
+    "published": "Wed, 09 Dec 2026 13:25:00 +0900",
+    "keywords": [
+      "AIモデル"
+    ],
+    "source": "GIGAZINE",
+    "detected_at": "2026-12-09 05:19:49",
+    "ai_summary": null
+  },
+  {
+    "title": "安くて高性能なAI「Muse Ember 1.1」をMetaがリリース、前バージョンより30％安価で12月15日までは無料",
+    "link": "https://gigazine.net/news/20261209-meta-muse-ember-1-1/",
+    "published": "Wed, 09 Dec 2026 13:12:00 +0900",
+    "keywords": [
+      "AIモデル"
+    ],
+    "source": "GIGAZINE",
+    "detected_at": "2026-12-09 05:19:49",
+    "ai_summary": null
+  },
+  {
+    "title": "自動車メーカーに必要な半導体がAIデータセンターのせいで不足し価格が上昇するとの予想",
+    "link": "https://gigazine.net/news/20261209-car-chip-shortage/",
+    "published": "Wed, 09 Dec 2026 12:03:00 +0900",
+    "keywords": [
+      "データセンター"
+    ],
+    "source": "GIGAZINE",
+    "detected_at": "2026-12-09 05:19:49",
+    "ai_summary": null
+  },
+  {
+    "title": "onsemi、AI向け売上高倍増でも主力は車載　共通の課題「電力密度」に挑む",
+    "link": "https://eetimes.itmedia.co.jp/ee/articles/2612/08/news093.html",
+    "published": "Wed, 09 Dec 2026 10:30:00 +0900",
+    "keywords": [
+      "データセンター"
+    ],
+    "source": "EE Times Japan 最新記事一覧",
+    "detected_at": "2026-12-09 05:19:51",
+    "ai_summary": null
+  },
+  {
+    "title": "50回目のSEMICON Japan、半導体の過去／未来を見る特別企画も",
+    "link": "https://eetimes.itmedia.co.jp/ee/articles/2612/09/news053.html",
+    "published": "Wed, 09 Dec 2026 10:00:00 +0900",
+    "keywords": [
+      "半導体製造装置"
+    ],
+    "source": "EE Times Japan 最新記事一覧",
+    "detected_at": "2026-12-09 05:19:51",
+    "ai_summary": null
+  },
+  {
     "title": "Microsoft、最先端AIの公開前の政府審査義務化を提言　2027年上半期の法制化を要請",
     "link": "https://www.itmedia.co.jp/news/article/2612/09/2000003848/",
     "published": "Wed, 09 Dec 2026 06:53:09 +0900",
