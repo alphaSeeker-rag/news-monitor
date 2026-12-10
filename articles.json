@@ -1,5 +1,60 @@
 [
   {
+    "title": "「2026年のAIまとめ」をOpenRouterが発表、2026年はAIエージェントが使用するトークン数が人間を上回る",
+    "link": "https://gigazine.net/news/20261209-openrouter-state-of-ai/",
+    "published": "Wed, 09 Dec 2026 21:00:00 +0900",
+    "keywords": [
+      "AIモデル"
+    ],
+    "source": "GIGAZINE",
+    "detected_at": "2026-12-10 02:45:00",
+    "ai_summary": null
+  },
+  {
+    "title": "AI「Claude」で数学の難問「ABC予想」など複数の重要な予想を証明したとAnthropicの研究者が発表",
+    "link": "https://gigazine.net/news/20261209-claude-math-statements/",
+    "published": "Wed, 09 Dec 2026 19:52:00 +0900",
+    "keywords": [
+      "AIモデル"
+    ],
+    "source": "GIGAZINE",
+    "detected_at": "2026-12-10 02:45:00",
+    "ai_summary": null
+  },
+  {
+    "title": "Nanometer Precision at Production Speed",
+    "link": "https://semiwiki.com/semiconductor-manufacturers/377171-nanometer-precision-at-production-speed/",
+    "published": "Wed, 09 Dec 2026 14:00:32 +0000",
+    "keywords": [
+      "HBM"
+    ],
+    "source": "SemiWiki",
+    "detected_at": "2026-12-10 02:45:01",
+    "ai_summary": null
+  },
+  {
+    "title": "LED世界首位のams OSRAM、次の成長は「光のデジタル化」",
+    "link": "https://eetimes.itmedia.co.jp/ee/articles/2612/10/news054.html",
+    "published": "Thu, 10 Dec 2026 11:00:00 +0900",
+    "keywords": [
+      "データセンター"
+    ],
+    "source": "EE Times Japan 最新記事一覧",
+    "detected_at": "2026-12-10 02:45:03",
+    "ai_summary": null
+  },
+  {
+    "title": "Dune: Part Three ends the trilogy in breathtaking form",
+    "link": "https://www.theverge.com/entertainment/1052942/dune-part-three-review",
+    "published": "2026-12-09T17:00:00-05:00",
+    "keywords": [
+      "EUV"
+    ],
+    "source": "The Verge",
+    "detected_at": "2026-12-10 02:45:04",
+    "ai_summary": null
+  },
+  {
     "title": "画像生成AI「Nano Banana 3／2.1」のどちらの画像が好きかを投票する「Nano Banana image vote」",
     "link": "https://gigazine.net/news/20261209-nano-banana-image-vote/",
     "published": "Wed, 09 Dec 2026 16:00:00 +0900",
