@@ -1,5 +1,38 @@
 [
   {
+    "title": "データセンター急増に伴う大気汚染で人々の寿命が縮まっているという研究結果",
+    "link": "https://gigazine.net/news/20261210-data-centers-pollution/",
+    "published": "Thu, 10 Dec 2026 15:00:00 +0900",
+    "keywords": [
+      "データセンター"
+    ],
+    "source": "GIGAZINE",
+    "detected_at": "2026-12-10 09:13:08",
+    "ai_summary": null
+  },
+  {
+    "title": "ついにGeminiがHermes AgentやOpenClawのAIモデルとして使用可能に、これまでは規約の問題でBANの危険があったが公式サポートされる",
+    "link": "https://gigazine.net/news/20261210-gemini-third-party-coding-agents/",
+    "published": "Thu, 10 Dec 2026 12:13:00 +0900",
+    "keywords": [
+      "AIモデル"
+    ],
+    "source": "GIGAZINE",
+    "detected_at": "2026-12-10 09:13:08",
+    "ai_summary": null
+  },
+  {
+    "title": "The Future Of Memory: Where HBM Goes Next",
+    "link": "https://semiengineering.com/the-future-of-memory-where-hbm-goes-next/",
+    "published": "Thu, 10 Dec 2026 08:08:02 +0000",
+    "keywords": [
+      "HBM"
+    ],
+    "source": "Semiconductor Engineering",
+    "detected_at": "2026-12-10 09:13:10",
+    "ai_summary": null
+  },
+  {
     "title": "「2026年のAIまとめ」をOpenRouterが発表、2026年はAIエージェントが使用するトークン数が人間を上回る",
     "link": "https://gigazine.net/news/20261209-openrouter-state-of-ai/",
     "published": "Wed, 09 Dec 2026 21:00:00 +0900",
