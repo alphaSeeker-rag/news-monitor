@@ -1,5 +1,84 @@
 [
   {
+    "title": "Google、音声文字起こし特化の「Gemini Transcribe 1」発表　YouTubeの字幕も高精度に",
+    "link": "https://www.itmedia.co.jp/news/article/2612/11/2000003953/",
+    "published": "Fri, 11 Dec 2026 12:32:56 +0900",
+    "keywords": [
+      "AIモデル"
+    ],
+    "source": "ITmedia NEWS 最新記事一覧",
+    "detected_at": "2026-12-11 05:39:43",
+    "ai_summary": null
+  },
+  {
+    "title": "旧オムロン電子部品事業「Aratas」、製造装置向けセンサー群開発に意欲",
+    "link": "https://eetimes.itmedia.co.jp/ee/articles/2612/11/news067.html",
+    "published": "Fri, 11 Dec 2026 12:00:00 +0900",
+    "keywords": [
+      "半導体製造装置"
+    ],
+    "source": "EE Times Japan 最新記事一覧",
+    "detected_at": "2026-12-11 05:39:48",
+    "ai_summary": null
+  },
+  {
+    "title": "トラックで移動する半導体工場！ 「モバイルファブ」をお披露目",
+    "link": "https://eetimes.itmedia.co.jp/ee/articles/2612/11/news044.html",
+    "published": "Fri, 11 Dec 2026 10:30:00 +0900",
+    "keywords": [
+      "半導体製造装置"
+    ],
+    "source": "EE Times Japan 最新記事一覧",
+    "detected_at": "2026-12-11 05:39:48",
+    "ai_summary": null
+  },
+  {
+    "title": "US Firms Face Higher Costs as New Rules Hike H-1B Workers’ Wages",
+    "link": "https://www.bloomberg.com/news/articles/2026-12-11/us-firms-face-higher-costs-as-new-rules-hike-h-1b-workers-wages",
+    "published": "Fri, 11 Dec 2026 02:36:18 GMT",
+    "keywords": [
+      "H-1B"
+    ],
+    "source": "Bloomberg Technology",
+    "detected_at": "2026-12-11 05:39:50",
+    "ai_summary": null
+  },
+  {
+    "title": "AWS、Claudeを顧客データセンターで利用可能に　AI基盤を構築・運用",
+    "link": "https://xtech.nikkei.com/atcl/nxt/column/18/03840/121000006/",
+    "published": "",
+    "keywords": [
+      "データセンター"
+    ],
+    "source": "全記事新着 - 日経クロステック",
+    "detected_at": "2026-12-11 05:39:51",
+    "ai_summary": null
+  },
+  {
+    "title": "ラピダス小池社長、NVIDIAと「自律型半導体工場」　製品に近い後工程品も",
+    "link": "https://xtech.nikkei.com/atcl/nxt/column/18/03836/120900007/",
+    "published": "",
+    "keywords": [
+      "半導体製造装置"
+    ],
+    "source": "全記事新着 - 日経クロステック",
+    "detected_at": "2026-12-11 05:39:51",
+    "ai_summary": null
+  },
+  {
+    "title": "エヌビディアが出資するネオクラウド企業､資金難でアンソロピック向けデータセンターの建設を一時停止 | 政治・経済・投資 | 東洋経済オンライン",
+    "link": "https://toyokeizai.net/articles/-/967335?utm_source=rss&utm_medium=http&utm_campaign=link_back",
+    "published": "Fri, 11 Dec 2026 08:30:00 +0900",
+    "keywords": [
+      "データセンター",
+      "ネオクラウド",
+      "資金調達"
+    ],
+    "source": "東洋経済オンライン",
+    "detected_at": "2026-12-11 05:39:52",
+    "ai_summary": null
+  },
+  {
     "title": "データセンター急増に伴う大気汚染で人々の寿命が縮まっているという研究結果",
     "link": "https://gigazine.net/news/20261210-data-centers-pollution/",
     "published": "Thu, 10 Dec 2026 15:00:00 +0900",
