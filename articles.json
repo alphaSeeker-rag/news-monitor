@@ -1,5 +1,82 @@
 [
   {
+    "title": "Baidu・Tencent・Alibabaの新型AIモデルにNVIDIAの輸出規制対象であるBlackwell GPUの痕跡が見つかる、中国本土に規制対象のGPUを配備したAI研究所が6か所存在か",
+    "link": "https://gigazine.net/news/20261215-tencent-alibaba-nvidia/",
+    "published": "Tue, 15 Dec 2026 16:00:00 +0900",
+    "keywords": [
+      "AIモデル"
+    ],
+    "source": "GIGAZINE",
+    "detected_at": "2026-12-15 09:54:46",
+    "ai_summary": null
+  },
+  {
+    "title": "連続した会話で動作する新しい「Geminiエージェント」登場、音声で会話できるGemini Liveもリアルタイムでエージェントがタスクを処理できるアップデートを提供開始",
+    "link": "https://gigazine.net/news/20261215-gemini-agent/",
+    "published": "Tue, 15 Dec 2026 13:25:00 +0900",
+    "keywords": [
+      "AIモデル"
+    ],
+    "source": "GIGAZINE",
+    "detected_at": "2026-12-15 09:54:46",
+    "ai_summary": null
+  },
+  {
+    "title": "CPUだけで文字起こしできるAIモデル「Kanaria v1.0」を東大発ベンチャーのParakeetが公開したので使ってみた",
+    "link": "https://gigazine.net/news/20261215-parakeet-kanaria-asr-transcribe/",
+    "published": "Tue, 15 Dec 2026 12:22:00 +0900",
+    "keywords": [
+      "AIモデル"
+    ],
+    "source": "GIGAZINE",
+    "detected_at": "2026-12-15 09:54:46",
+    "ai_summary": null
+  },
+  {
+    "title": "「DeepSeek-V4.1-Flash-1214」が無償公開される、GPT-6.2 SolやClaude Opus 5.5と競う性能で3Dモデル作成も可能",
+    "link": "https://gigazine.net/news/20261215-deepseek-v4-1-flash-1214/",
+    "published": "Tue, 15 Dec 2026 10:44:00 +0900",
+    "keywords": [
+      "AIモデル"
+    ],
+    "source": "GIGAZINE",
+    "detected_at": "2026-12-15 09:54:46",
+    "ai_summary": null
+  },
+  {
+    "title": "ルネサスがシャープ亀山第2工場買収　「世界の亀山」、パワー半導体の生産拠点に",
+    "link": "https://eetimes.itmedia.co.jp/ee/articles/2612/15/news077.html",
+    "published": "Tue, 15 Dec 2026 16:07:00 +0900",
+    "keywords": [
+      "データセンター"
+    ],
+    "source": "EE Times Japan 最新記事一覧",
+    "detected_at": "2026-12-15 09:54:49",
+    "ai_summary": null
+  },
+  {
+    "title": "建設供給力の不足が投資制約、解消に向けてAI活用を要件化　政府「成長戦略」",
+    "link": "https://xtech.nikkei.com/atcl/nxt/column/18/00142/02860/",
+    "published": "",
+    "keywords": [
+      "データセンター"
+    ],
+    "source": "全記事新着 - 日経クロステック",
+    "detected_at": "2026-12-15 09:54:53",
+    "ai_summary": null
+  },
+  {
+    "title": "カゴヤのデータセンターで停電、非常用電源起動せず　復旧困難なデータも",
+    "link": "https://xtech.nikkei.com/atcl/nxt/column/18/00598/011300394/",
+    "published": "",
+    "keywords": [
+      "データセンター"
+    ],
+    "source": "全記事新着 - 日経クロステック",
+    "detected_at": "2026-12-15 09:54:53",
+    "ai_summary": null
+  },
+  {
     "title": "市有地にデータセンター建設計画　住民が公害調停を申請　大阪・箕面",
     "link": "http://www.asahi.com/articles/ASVDG32Z9VDGOXIE01YM.html?ref=rss",
     "published": "",
