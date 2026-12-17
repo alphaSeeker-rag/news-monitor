@@ -1,5 +1,93 @@
 [
   {
+    "title": "米4州、米中のAI大手を提訴　「核兵器開発競争」になぞらえ　十分な安全確保を要求",
+    "link": "https://www.itmedia.co.jp/news/article/2612/17/2000004133/",
+    "published": "Thu, 17 Dec 2026 13:32:43 +0900",
+    "keywords": [
+      "AIモデル"
+    ],
+    "source": "ITmedia NEWS 最新記事一覧",
+    "detected_at": "2026-12-17 17:50:09",
+    "ai_summary": null
+  },
+  {
+    "title": "Googleがサイバー防御特化型AI「Gemini Titanium」を発表、Chromeの基盤から140件の未知の脆弱性を発見",
+    "link": "https://gigazine.net/news/20261217-google-gemini-titanium/",
+    "published": "Thu, 17 Dec 2026 17:35:00 +0900",
+    "keywords": [
+      "AIモデル"
+    ],
+    "source": "GIGAZINE",
+    "detected_at": "2026-12-17 17:50:10",
+    "ai_summary": null
+  },
+  {
+    "title": "AIエージェントの失敗原因を見つけて改善するツール「AutoFA」をNVIDIAが公開",
+    "link": "https://gigazine.net/news/20261217-nvidia-autofa/",
+    "published": "Thu, 17 Dec 2026 13:37:00 +0900",
+    "keywords": [
+      "AIモデル"
+    ],
+    "source": "GIGAZINE",
+    "detected_at": "2026-12-17 17:50:10",
+    "ai_summary": null
+  },
+  {
+    "title": "High-NA EUV: Up In Stitches",
+    "link": "https://semiengineering.com/high-na-euv-up-in-stitches/",
+    "published": "Thu, 17 Dec 2026 08:07:26 +0000",
+    "keywords": [
+      "EUV"
+    ],
+    "source": "Semiconductor Engineering",
+    "detected_at": "2026-12-17 17:50:13",
+    "ai_summary": null
+  },
+  {
+    "title": "Breaking The Memory Wall: How HBM Powers AI Data Centers",
+    "link": "https://semiengineering.com/breaking-the-memory-wall-how-hbm-powers-ai-data-centers/",
+    "published": "Thu, 17 Dec 2026 08:03:18 +0000",
+    "keywords": [
+      "HBM"
+    ],
+    "source": "Semiconductor Engineering",
+    "detected_at": "2026-12-17 17:50:13",
+    "ai_summary": null
+  },
+  {
+    "title": "High-NA EUV: The Next Generation Of AI Chipmaking Emerges",
+    "link": "https://semiengineering.com/high-na-euv-the-next-generation-of-ai-chipmaking-emerges/",
+    "published": "Thu, 17 Dec 2026 08:01:31 +0000",
+    "keywords": [
+      "EUV"
+    ],
+    "source": "Semiconductor Engineering",
+    "detected_at": "2026-12-17 17:50:13",
+    "ai_summary": null
+  },
+  {
+    "title": "メモリチップを「立てる」新発想、AI向けメモリの低コスト化へ",
+    "link": "https://eetimes.itmedia.co.jp/ee/articles/2612/17/news029.html",
+    "published": "Thu, 17 Dec 2026 15:30:00 +0900",
+    "keywords": [
+      "HBM"
+    ],
+    "source": "EE Times Japan 最新記事一覧",
+    "detected_at": "2026-12-17 17:50:13",
+    "ai_summary": null
+  },
+  {
+    "title": "三井化学、CNT製EUVペリクルの開発加速　「フッ素フリー材料」も初展示",
+    "link": "https://eetimes.itmedia.co.jp/ee/articles/2612/17/news049.html",
+    "published": "Thu, 17 Dec 2026 13:30:00 +0900",
+    "keywords": [
+      "EUV"
+    ],
+    "source": "EE Times Japan 最新記事一覧",
+    "detected_at": "2026-12-17 17:50:13",
+    "ai_summary": null
+  },
+  {
     "title": "AppleとMicron、米国製メモリで提携拡大　自社製5Gモデム向け、85億ドル規模",
     "link": "https://www.itmedia.co.jp/news/article/2612/17/2000004123/",
     "published": "Thu, 17 Dec 2026 11:34:06 +0900",
