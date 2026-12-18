@@ -1,5 +1,94 @@
 [
   {
+    "title": "国産AIモデルに新顔、Noetraが初のLLM開発　去年公開の米中オープンモデルと同等以上の性能に",
+    "link": "https://www.itmedia.co.jp/news/article/2612/18/2000004195/",
+    "published": "Fri, 18 Dec 2026 19:39:59 +0900",
+    "keywords": [
+      "AIモデル",
+      "国産AI"
+    ],
+    "source": "ITmedia NEWS 最新記事一覧",
+    "detected_at": "2026-12-18 17:35:21",
+    "ai_summary": null
+  },
+  {
+    "title": "大阪・箕面市長がデータセンターで国に要望書　地域住民との共生へ",
+    "link": "http://www.asahi.com/articles/ASVDL3RSNVDLOXIE040M.html?ref=rss",
+    "published": "",
+    "keywords": [
+      "データセンター"
+    ],
+    "source": "朝日新聞",
+    "detected_at": "2026-12-18 17:35:21",
+    "ai_summary": null
+  },
+  {
+    "title": "データセンターと住民の共生めざす　大阪府、事業者向け手引を策定へ",
+    "link": "http://www.asahi.com/articles/ASVDL2Q0JVDLOXIE02LM.html?ref=rss",
+    "published": "",
+    "keywords": [
+      "データセンター"
+    ],
+    "source": "朝日新聞",
+    "detected_at": "2026-12-18 17:35:21",
+    "ai_summary": null
+  },
+  {
+    "title": "リアルタイムでのやり取りをベースとしたAIモデル「Inkling Interaction」が登場、OpenAI元CTOのミラ・ムラティ率いるThinking Machines Labが開発",
+    "link": "https://gigazine.net/news/20261218-inkling-interaction-thinking-machines/",
+    "published": "Fri, 18 Dec 2026 13:04:00 +0900",
+    "keywords": [
+      "AIモデル"
+    ],
+    "source": "GIGAZINE",
+    "detected_at": "2026-12-18 17:35:22",
+    "ai_summary": null
+  },
+  {
+    "title": "Metaが音声会話AI「Muse Realtime Voice」をリリース",
+    "link": "https://gigazine.net/news/20261218-meta-muse-realtime-voice/",
+    "published": "Fri, 18 Dec 2026 12:55:00 +0900",
+    "keywords": [
+      "AIモデル"
+    ],
+    "source": "GIGAZINE",
+    "detected_at": "2026-12-18 17:35:22",
+    "ai_summary": null
+  },
+  {
+    "title": "Chip Industry Week In Review",
+    "link": "https://semiengineering.com/chip-industry-week-in-review-168/",
+    "published": "Fri, 18 Dec 2026 08:01:34 +0000",
+    "keywords": [
+      "H-1B"
+    ],
+    "source": "Semiconductor Engineering",
+    "detected_at": "2026-12-18 17:35:24",
+    "ai_summary": null
+  },
+  {
+    "title": "キオクシアが東芝のフィリピンSSD生産事業を買収　AI需要増に対応",
+    "link": "https://eetimes.itmedia.co.jp/ee/articles/2612/18/news098.html",
+    "published": "Fri, 18 Dec 2026 17:04:00 +0900",
+    "keywords": [
+      "データセンター"
+    ],
+    "source": "EE Times Japan 最新記事一覧",
+    "detected_at": "2026-12-18 17:35:25",
+    "ai_summary": null
+  },
+  {
+    "title": "2027大予測､AI時代の勝者はどこだ　日本の勝機は｢現場｣に､人型ロボや自動運転､植物工場､海洋無人機に見る稼ぐ力 | ビジネス | 東洋経済オンライン",
+    "link": "https://toyokeizai.net/articles/-/967822?utm_source=rss&utm_medium=http&utm_campaign=link_back",
+    "published": "Fri, 18 Dec 2026 18:00:00 +0900",
+    "keywords": [
+      "AIモデル"
+    ],
+    "source": "東洋経済オンライン",
+    "detected_at": "2026-12-18 17:35:30",
+    "ai_summary": null
+  },
+  {
     "title": "AnthropicがAIで見つけた270件の科学的発見の候補を公開し検証に最大161億円を提供",
     "link": "https://gigazine.net/news/20261218-anthropic-claude-conjectures/",
     "published": "Fri, 18 Dec 2026 12:21:00 +0900",
