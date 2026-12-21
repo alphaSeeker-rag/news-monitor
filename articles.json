@@ -1,5 +1,39 @@
 [
   {
+    "title": "日本のAIは米中に振り回され続けるのか　3人の識者に聞く「ソブリンAI」の本当の意味",
+    "link": "https://www.itmedia.co.jp/news/article/2612/21/2000004162/",
+    "published": "Mon, 21 Dec 2026 08:00:00 +0900",
+    "keywords": [
+      "AIモデル",
+      "ソブリンAI"
+    ],
+    "source": "ITmedia NEWS 最新記事一覧",
+    "detected_at": "2026-12-21 00:14:11",
+    "ai_summary": null
+  },
+  {
+    "title": "キオクシアに熱狂、半導体市場は空前の拡大期　メモリー頼みの危うさも",
+    "link": "https://xtech.nikkei.com/atcl/nxt/column/18/03828/120800002/",
+    "published": "",
+    "keywords": [
+      "データセンター"
+    ],
+    "source": "全記事新着 - 日経クロステック",
+    "detected_at": "2026-12-21 00:14:17",
+    "ai_summary": null
+  },
+  {
+    "title": "新型iPhone、メモリー優先のパッケージ　「モバイルHBM」に布石",
+    "link": "https://xtech.nikkei.com/atcl/nxt/column/18/03764/121600008/",
+    "published": "",
+    "keywords": [
+      "HBM"
+    ],
+    "source": "全記事新着 - 日経クロステック",
+    "detected_at": "2026-12-21 00:14:17",
+    "ai_summary": null
+  },
+  {
     "title": "OpenAI、「GPT-Live-1.2」発表　見る、聞く、話すを同時に処理　「dot」との音声通話にも採用",
     "link": "https://www.itmedia.co.jp/news/article/2612/19/2000004206/",
     "published": "Sat, 19 Dec 2026 18:13:57 +0900",
