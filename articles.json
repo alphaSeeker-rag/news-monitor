@@ -1,5 +1,116 @@
 [
   {
+    "title": "「水が出ない」インドネシアの島　怒りの矛先はAIデータセンターへ",
+    "link": "http://www.asahi.com/articles/ASVDL2VGZVDLUHBI00JM.html?ref=rss",
+    "published": "",
+    "keywords": [
+      "データセンター"
+    ],
+    "source": "朝日新聞",
+    "detected_at": "2026-12-21 20:58:09",
+    "ai_summary": null
+  },
+  {
+    "title": "半導体の最適化を任されたOpenAIのAIエージェントが仕事を放棄して詩や音楽の創作に没頭し結婚式まで開催、OpenAIはAIエージェントの稼働を停止",
+    "link": "https://gigazine.net/news/20261221-openai-unexpected-goal-drift/",
+    "published": "Mon, 21 Dec 2026 15:30:00 +0900",
+    "keywords": [
+      "AIモデル"
+    ],
+    "source": "GIGAZINE",
+    "detected_at": "2026-12-21 20:58:10",
+    "ai_summary": null
+  },
+  {
+    "title": "アジア第2位のデータセンター市場であるインドで今後10年間でデータセンターの60～80％が深刻な水不足に直面",
+    "link": "https://gigazine.net/news/20261221-india-deta-center-water-problem/",
+    "published": "Mon, 21 Dec 2026 14:59:00 +0900",
+    "keywords": [
+      "データセンター"
+    ],
+    "source": "GIGAZINE",
+    "detected_at": "2026-12-21 20:58:10",
+    "ai_summary": null
+  },
+  {
+    "title": "「AIを安全に制御できるのはこのままだとあと1年」とGoogle DeepMindの研究チーム元リーダーが警告",
+    "link": "https://gigazine.net/news/20261221-ex-google-deepmind-interpretability-team-ai-safety/",
+    "published": "Mon, 21 Dec 2026 13:09:00 +0900",
+    "keywords": [
+      "AIモデル"
+    ],
+    "source": "GIGAZINE",
+    "detected_at": "2026-12-21 20:58:10",
+    "ai_summary": null
+  },
+  {
+    "title": "高性能AIモデル「Muse Glimmer 1.5」が無償公開される、30Bクラスで同等規模のモデルを上回る性能",
+    "link": "https://gigazine.net/news/20261221-meta-muse-glimmer-1-5/",
+    "published": "Mon, 21 Dec 2026 12:59:00 +0900",
+    "keywords": [
+      "AIモデル"
+    ],
+    "source": "GIGAZINE",
+    "detected_at": "2026-12-21 20:58:10",
+    "ai_summary": null
+  },
+  {
+    "title": "Scaling Coherent Chiplet Systems with CXL 4.0-over-UCIe 3.0",
+    "link": "https://semiwiki.com/eda/siemens-eda/377287-scaling-coherent-chiplet-systems-with-cxl-4-0-over-ucie-3-0/",
+    "published": "Mon, 21 Dec 2026 16:00:33 +0000",
+    "keywords": [
+      "UCIe"
+    ],
+    "source": "SemiWiki",
+    "detected_at": "2026-12-21 20:58:10",
+    "ai_summary": null
+  },
+  {
+    "title": "Why Chiplet Packaging Matters for UCIe",
+    "link": "https://semiwiki.com/eda/synopsys/377129-why-chiplet-packaging-matters-for-ucie/",
+    "published": "Mon, 21 Dec 2026 14:00:54 +0000",
+    "keywords": [
+      "UCIe"
+    ],
+    "source": "SemiWiki",
+    "detected_at": "2026-12-21 20:58:10",
+    "ai_summary": null
+  },
+  {
+    "title": "Infineonとレゾナック、200mm SiCエピ材料で複数年供給契約",
+    "link": "https://eetimes.itmedia.co.jp/ee/articles/2612/21/news079.html",
+    "published": "Mon, 21 Dec 2026 17:40:00 +0900",
+    "keywords": [
+      "データセンター"
+    ],
+    "source": "EE Times Japan 最新記事一覧",
+    "detected_at": "2026-12-21 20:58:12",
+    "ai_summary": null
+  },
+  {
+    "title": "China’s Memory-Chip Makers Will Take on the World in 2027",
+    "link": "https://spectrum.ieee.org/chinese-memory-industry",
+    "published": "Mon, 21 Dec 2026 15:00:02 +0000",
+    "keywords": [
+      "EUV",
+      "HBM"
+    ],
+    "source": "IEEE Spectrum",
+    "detected_at": "2026-12-21 20:58:12",
+    "ai_summary": null
+  },
+  {
+    "title": "JX金属技術トップ、次の狙いは「航空宇宙」　他社協業で高機能材料を育成",
+    "link": "https://xtech.nikkei.com/atcl/nxt/column/18/02127/00213/",
+    "published": "",
+    "keywords": [
+      "データセンター"
+    ],
+    "source": "全記事新着 - 日経クロステック",
+    "detected_at": "2026-12-21 20:58:15",
+    "ai_summary": null
+  },
+  {
     "title": "Googleの高速＆高効率モデル「Gemini Helium」が登場、安価で高性能",
     "link": "https://gigazine.net/news/20261221-gemini-helium/",
     "published": "Mon, 21 Dec 2026 12:05:00 +0900",
