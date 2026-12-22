@@ -1,5 +1,60 @@
 [
   {
+    "title": "OpenAI、最先端AIモデルを企業や研究機関に先行提供する「Voyager」始動　第1弾は「GPT-Ada」",
+    "link": "https://www.itmedia.co.jp/news/article/2612/22/2000004267/",
+    "published": "Tue, 22 Dec 2026 08:50:14 +0900",
+    "keywords": [
+      "AIモデル"
+    ],
+    "source": "ITmedia NEWS 最新記事一覧",
+    "detected_at": "2026-12-22 02:33:57",
+    "ai_summary": null
+  },
+  {
+    "title": "OpenAI、新AIモデル「GPT-Ada」発表　半導体設計から宇宙物理学、3Dゲーム開発まで",
+    "link": "https://www.itmedia.co.jp/news/article/2612/22/2000004269/",
+    "published": "Tue, 22 Dec 2026 08:48:55 +0900",
+    "keywords": [
+      "AIモデル"
+    ],
+    "source": "ITmedia NEWS 最新記事一覧",
+    "detected_at": "2026-12-22 02:33:57",
+    "ai_summary": null
+  },
+  {
+    "title": "「Claude Opus 5.6」と「Claude Sonnet 5.6」が登場、FableもGeminiも超える性能で3D制作機能「Claude 3D Builds」も登場",
+    "link": "https://gigazine.net/news/20261222-anthropic-claude-opus-sonnet-5-6/",
+    "published": "Tue, 22 Dec 2026 10:56:00 +0900",
+    "keywords": [
+      "AIモデル"
+    ],
+    "source": "GIGAZINE",
+    "detected_at": "2026-12-22 02:33:58",
+    "ai_summary": null
+  },
+  {
+    "title": "OpenAIがサイバー攻撃対策AI「GPT-6.2 Cyber」を発表、ソースコード非公開のコンパイル済みバイナリに対しても攻撃を実行して脆弱性を特定可能",
+    "link": "https://gigazine.net/news/20261222-openai-gpt-6-2-cyber/",
+    "published": "Tue, 22 Dec 2026 10:37:00 +0900",
+    "keywords": [
+      "AIモデル"
+    ],
+    "source": "GIGAZINE",
+    "detected_at": "2026-12-22 02:33:58",
+    "ai_summary": null
+  },
+  {
+    "title": "保険大手アクサのCEOが中国製AIモデルの利用は「不可避」と予測、AIで人材需要が増えるとの見方も",
+    "link": "https://gigazine.net/news/20261222-axa-chinese-ai-unavoidable/",
+    "published": "Tue, 22 Dec 2026 07:00:00 +0900",
+    "keywords": [
+      "AIモデル"
+    ],
+    "source": "GIGAZINE",
+    "detected_at": "2026-12-22 02:33:58",
+    "ai_summary": null
+  },
+  {
     "title": "「水が出ない」インドネシアの島　怒りの矛先はAIデータセンターへ",
     "link": "http://www.asahi.com/articles/ASVDL2VGZVDLUHBI00JM.html?ref=rss",
     "published": "",
