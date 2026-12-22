@@ -1,5 +1,27 @@
 [
   {
+    "title": "中国は内モンゴル自治区に34GW規模のデータセンターを展開予定",
+    "link": "https://gigazine.net/news/20261222-inner-monglia-data-center/",
+    "published": "Tue, 22 Dec 2026 22:30:00 +0900",
+    "keywords": [
+      "データセンター"
+    ],
+    "source": "GIGAZINE",
+    "detected_at": "2026-12-22 19:01:11",
+    "ai_summary": null
+  },
+  {
+    "title": "AIに自動販売機を1年間経営させるベンチマーク「Vending-Bench 3」でGPT-6.3 Astraが2位のClaude Fable 5.2に5倍以上の差をつけて圧勝",
+    "link": "https://gigazine.net/news/20261222-vending-bench-3/",
+    "published": "Tue, 22 Dec 2026 20:00:00 +0900",
+    "keywords": [
+      "AIモデル"
+    ],
+    "source": "GIGAZINE",
+    "detected_at": "2026-12-22 19:01:11",
+    "ai_summary": null
+  },
+  {
     "title": "中国製AI「Kimi K3.2 Flash」が登場、コスパ重視モデルながらKimi K3.1 Proと同等の性能を発揮し近日中にオープンウェイトモデルとしても公開予定",
     "link": "https://gigazine.net/news/20261222-kimi-k3-2-flash/",
     "published": "Tue, 22 Dec 2026 13:32:00 +0900",
