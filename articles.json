@@ -1,5 +1,39 @@
 [
   {
+    "title": "中国製AI「Kimi K3.2 Flash」が登場、コスパ重視モデルながらKimi K3.1 Proと同等の性能を発揮し近日中にオープンウェイトモデルとしても公開予定",
+    "link": "https://gigazine.net/news/20261222-kimi-k3-2-flash/",
+    "published": "Tue, 22 Dec 2026 13:32:00 +0900",
+    "keywords": [
+      "AIモデル"
+    ],
+    "source": "GIGAZINE",
+    "detected_at": "2026-12-22 05:25:09",
+    "ai_summary": null
+  },
+  {
+    "title": "国産AIモデル「edama-petit-0.1」が無償公開される、日本でフルスクラッチ開発されたモデルでGGUF公開済みなので手軽に試せる",
+    "link": "https://gigazine.net/news/20261222-third-intelligence-edama-petit/",
+    "published": "Tue, 22 Dec 2026 12:09:00 +0900",
+    "keywords": [
+      "AIモデル",
+      "国産AI"
+    ],
+    "source": "GIGAZINE",
+    "detected_at": "2026-12-22 05:25:09",
+    "ai_summary": null
+  },
+  {
+    "title": "車載機器を作る前に電波障害を予測、ノイズ再現モデルを無償提供",
+    "link": "https://eetimes.itmedia.co.jp/ee/articles/2612/22/news036.html",
+    "published": "Tue, 22 Dec 2026 13:30:00 +0900",
+    "keywords": [
+      "イーサネット"
+    ],
+    "source": "EE Times Japan 最新記事一覧",
+    "detected_at": "2026-12-22 05:25:12",
+    "ai_summary": null
+  },
+  {
     "title": "OpenAI、最先端AIモデルを企業や研究機関に先行提供する「Voyager」始動　第1弾は「GPT-Ada」",
     "link": "https://www.itmedia.co.jp/news/article/2612/22/2000004267/",
     "published": "Tue, 22 Dec 2026 08:50:14 +0900",
