@@ -1,5 +1,27 @@
 [
   {
+    "title": "METR、AnthropicのAI監視体制を独立評価　AIが開発を妨害する恐れ",
+    "link": "https://www.itmedia.co.jp/news/article/2612/23/2000004323/",
+    "published": "Wed, 23 Dec 2026 11:16:25 +0900",
+    "keywords": [
+      "AIモデル"
+    ],
+    "source": "ITmedia NEWS 最新記事一覧",
+    "detected_at": "2026-12-23 04:40:30",
+    "ai_summary": null
+  },
+  {
+    "title": "Claudeに自分の家系図を調べさせようとしたら安全上の理由で拒否される事態に",
+    "link": "https://gigazine.net/news/20261223-claude-opus-block-research/",
+    "published": "Wed, 23 Dec 2026 11:20:00 +0900",
+    "keywords": [
+      "AIモデル"
+    ],
+    "source": "GIGAZINE",
+    "detected_at": "2026-12-23 04:40:30",
+    "ai_summary": null
+  },
+  {
     "title": "AI半導体、Googleが「垂直給電」　推論シフトで新たな電源制御",
     "link": "https://xtech.nikkei.com/atcl/nxt/column/18/00001/12241/",
     "published": "",
