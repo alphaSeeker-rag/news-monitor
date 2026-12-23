@@ -1,5 +1,82 @@
 [
   {
+    "title": "200体のAIエージェントが1億パラメータを直接「記入」して学習なしで言語モデルを構築することに成功、かかった時間はわずか73時間",
+    "link": "https://gigazine.net/news/20261223-vals-ai-loch-ericht/",
+    "published": "Wed, 23 Dec 2026 21:00:00 +0900",
+    "keywords": [
+      "AIモデル"
+    ],
+    "source": "GIGAZINE",
+    "detected_at": "2026-12-23 18:52:58",
+    "ai_summary": null
+  },
+  {
+    "title": "小型高速AIモデル「LFM3」をさらに高速化する投機的デコーディング用ドラフトモデル「LFM3-DFlash2」が登場、スマホで200tok/s超えを実現",
+    "link": "https://gigazine.net/news/20261223-lfm3-dflash2/",
+    "published": "Wed, 23 Dec 2026 18:18:00 +0900",
+    "keywords": [
+      "AIモデル"
+    ],
+    "source": "GIGAZINE",
+    "detected_at": "2026-12-23 18:52:58",
+    "ai_summary": null
+  },
+  {
+    "title": "ローカルAIをエージェントとして使える「Bionic」のiPhoneアプリ版が登場、外出先から自宅で動作中のAIモデルにアクセス可能",
+    "link": "https://gigazine.net/news/20261223-bionic-lm-studio-iphone/",
+    "published": "Wed, 23 Dec 2026 15:53:00 +0900",
+    "keywords": [
+      "AIモデル"
+    ],
+    "source": "GIGAZINE",
+    "detected_at": "2026-12-23 18:52:58",
+    "ai_summary": null
+  },
+  {
+    "title": "Anthropicが未公開の最先端AI「モデル8」の学習完了を公表、AIの自己改善を抑える14日間の利用制限も試験実施",
+    "link": "https://gigazine.net/news/20261223-anthropic-speed-limit/",
+    "published": "Wed, 23 Dec 2026 14:30:00 +0900",
+    "keywords": [
+      "AIモデル"
+    ],
+    "source": "GIGAZINE",
+    "detected_at": "2026-12-23 18:52:58",
+    "ai_summary": null
+  },
+  {
+    "title": "Anthropicは自己改善型AIが2027年夏までに登場すると予想、ホワイトカラーの仕事をこなせるAIモデルをAI自身が開発可能に",
+    "link": "https://gigazine.net/news/20261223-anthropic-recursive-self-improvement/",
+    "published": "Wed, 23 Dec 2026 14:14:00 +0900",
+    "keywords": [
+      "AIモデル"
+    ],
+    "source": "GIGAZINE",
+    "detected_at": "2026-12-23 18:52:58",
+    "ai_summary": null
+  },
+  {
+    "title": "特定のAIモデルで出力されたことを証明する「FlashProve」をAnthropicがアップデート、アーキテクチャの隠ぺいや効率性向上など",
+    "link": "https://gigazine.net/news/20261223-anthropic-flashprove-update/",
+    "published": "Wed, 23 Dec 2026 14:00:00 +0900",
+    "keywords": [
+      "AIモデル"
+    ],
+    "source": "GIGAZINE",
+    "detected_at": "2026-12-23 18:52:58",
+    "ai_summary": null
+  },
+  {
+    "title": "電力網への接続を待たず稼働も　日立のモジュール型AIデータセンター",
+    "link": "https://eetimes.itmedia.co.jp/ee/articles/2612/23/news031.html",
+    "published": "Wed, 23 Dec 2026 13:30:00 +0900",
+    "keywords": [
+      "データセンター"
+    ],
+    "source": "EE Times Japan 最新記事一覧",
+    "detected_at": "2026-12-23 18:53:01",
+    "ai_summary": null
+  },
+  {
     "title": "METR、AnthropicのAI監視体制を独立評価　AIが開発を妨害する恐れ",
     "link": "https://www.itmedia.co.jp/news/article/2612/23/2000004323/",
     "published": "Wed, 23 Dec 2026 11:16:25 +0900",
