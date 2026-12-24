@@ -1,5 +1,27 @@
 [
   {
+    "title": "AnthropicがClaudeによる暗号技術の研究ノート222件を公開、ビットコインやZcashの耐量子暗号への移行についても分析",
+    "link": "https://gigazine.net/news/20261224-anthropic-claude-cryptography-research-notes/",
+    "published": "Thu, 24 Dec 2026 12:15:00 +0900",
+    "keywords": [
+      "AIモデル"
+    ],
+    "source": "GIGAZINE",
+    "detected_at": "2026-12-24 04:45:56",
+    "ai_summary": null
+  },
+  {
+    "title": "中国製高性能AIモデル「GLM-5.4」がオープンウェイトモデルとして無償公開される",
+    "link": "https://gigazine.net/news/20261224-glm-5-4-open-weight/",
+    "published": "Thu, 24 Dec 2026 10:30:00 +0900",
+    "keywords": [
+      "AIモデル"
+    ],
+    "source": "GIGAZINE",
+    "detected_at": "2026-12-24 04:45:56",
+    "ai_summary": null
+  },
+  {
     "title": "2027年のHBM出荷、Samsungが逆転首位へ　シェア40％に",
     "link": "https://eetimes.itmedia.co.jp/ee/articles/2612/24/news040.html",
     "published": "Thu, 24 Dec 2026 09:30:00 +0900",
