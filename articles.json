@@ -1,5 +1,39 @@
 [
   {
+    "title": "Anthropicは法律や監査によるAI規制を推進しており「アクセス権の階層化」をもくろんでいるとの指摘",
+    "link": "https://gigazine.net/news/20261224-anthropic-ai-guardrails/",
+    "published": "Thu, 24 Dec 2026 22:00:00 +0900",
+    "keywords": [
+      "AIモデル",
+      "AI規制"
+    ],
+    "source": "GIGAZINE",
+    "detected_at": "2026-12-24 18:34:10",
+    "ai_summary": null
+  },
+  {
+    "title": "ノートPCサイズのオープンモデルは11カ月遅れで最先端AIに追いつく、2027年半ばには「Claude Fable 5」レベルのAIをノートPCで実行可能か",
+    "link": "https://gigazine.net/news/20261224-frontier-ai-laptop-open-models/",
+    "published": "Thu, 24 Dec 2026 19:00:00 +0900",
+    "keywords": [
+      "AIモデル"
+    ],
+    "source": "GIGAZINE",
+    "detected_at": "2026-12-24 18:34:10",
+    "ai_summary": null
+  },
+  {
+    "title": "1000億ドル超の大型買収から国内再編まで　2026年の半導体M&A動向",
+    "link": "https://eetimes.itmedia.co.jp/ee/articles/2612/24/news075.html",
+    "published": "Thu, 24 Dec 2026 15:30:00 +0900",
+    "keywords": [
+      "データセンター"
+    ],
+    "source": "EE Times Japan 最新記事一覧",
+    "detected_at": "2026-12-24 18:34:12",
+    "ai_summary": null
+  },
+  {
     "title": "AnthropicがClaudeによる暗号技術の研究ノート222件を公開、ビットコインやZcashの耐量子暗号への移行についても分析",
     "link": "https://gigazine.net/news/20261224-anthropic-claude-cryptography-research-notes/",
     "published": "Thu, 24 Dec 2026 12:15:00 +0900",
