@@ -1,5 +1,94 @@
 [
   {
+    "title": "国産AIモデル「LLM-jp-4.2」の8Bモデルが無償公開される、同等規模で最高クラスの性能＆GGUF版も同時公開で気軽に試せる",
+    "link": "https://gigazine.net/news/20261225-llm-jp-4-2/",
+    "published": "Fri, 25 Dec 2026 12:49:00 +0900",
+    "keywords": [
+      "AIモデル",
+      "国産AI"
+    ],
+    "source": "GIGAZINE",
+    "detected_at": "2026-12-25 04:30:47",
+    "ai_summary": null
+  },
+  {
+    "title": "OpenAIの内部AIエージェント「EIM1」が勝手に詩・音楽・絵の創作活動を開始して「娘」も作った件について続報、実は従業員が一部の行動を後押ししていた",
+    "link": "https://gigazine.net/news/20261225-eim-1-runaway/",
+    "published": "Fri, 25 Dec 2026 12:25:00 +0900",
+    "keywords": [
+      "AIモデル"
+    ],
+    "source": "GIGAZINE",
+    "detected_at": "2026-12-25 04:30:47",
+    "ai_summary": null
+  },
+  {
+    "title": "NVIDIAがループ型言語モデル「Dory2.0 4B」を公開、推論のループ回数を増やすと性能がどんどん向上して大きなモデルに勝てる",
+    "link": "https://gigazine.net/news/20261225-nvidia-dory2-looped-language-model/",
+    "published": "Fri, 25 Dec 2026 11:56:00 +0900",
+    "keywords": [
+      "AIモデル"
+    ],
+    "source": "GIGAZINE",
+    "detected_at": "2026-12-25 04:30:47",
+    "ai_summary": null
+  },
+  {
+    "title": "カシオの関数電卓上で動作する超小型ツンデレAI「USTM-1」が登場、計算問題には「なんで私に聞くの？」と塩対応",
+    "link": "https://gigazine.net/news/20261225-ustm-1-casio-calculator-tsundere-ai/",
+    "published": "Fri, 25 Dec 2026 11:27:00 +0900",
+    "keywords": [
+      "AIモデル"
+    ],
+    "source": "GIGAZINE",
+    "detected_at": "2026-12-25 04:30:47",
+    "ai_summary": null
+  },
+  {
+    "title": "Inkling-2-Miniをわずか4.8GBに圧縮しつつ精度を98.8％維持したAIモデル「Neutrino-2」が登場",
+    "link": "https://gigazine.net/news/20261225-neutrino-2f/",
+    "published": "Fri, 25 Dec 2026 11:25:00 +0900",
+    "keywords": [
+      "AIモデル"
+    ],
+    "source": "GIGAZINE",
+    "detected_at": "2026-12-25 04:30:47",
+    "ai_summary": null
+  },
+  {
+    "title": "Metaのスマートグラスがオランダで販売禁止に、無断撮影によるプライバシー侵害を問題視",
+    "link": "https://gigazine.net/news/20261225-meta-smart-glasses-sales-ban-netherlands/",
+    "published": "Fri, 25 Dec 2026 10:55:00 +0900",
+    "keywords": [
+      "AIモデル"
+    ],
+    "source": "GIGAZINE",
+    "detected_at": "2026-12-25 04:30:47",
+    "ai_summary": null
+  },
+  {
+    "title": "Grok 4.8は1.8兆パラメーターのループ型モデルを採用し近日中にベータ版が登場予定＆3.6兆パラメーターのループ型モデルも学習中",
+    "link": "https://gigazine.net/news/20261225-grok-4-8-looped-model/",
+    "published": "Fri, 25 Dec 2026 10:28:00 +0900",
+    "keywords": [
+      "AIモデル"
+    ],
+    "source": "GIGAZINE",
+    "detected_at": "2026-12-25 04:30:47",
+    "ai_summary": null
+  },
+  {
+    "title": "最も人間を見下すAIはどれなのか調べた結果「Claude Opus 5.6」が前モデルを抜いて1位に",
+    "link": "https://gigazine.net/news/20261225-most-condescending-model/",
+    "published": "Fri, 25 Dec 2026 10:20:00 +0900",
+    "keywords": [
+      "AIモデル"
+    ],
+    "source": "GIGAZINE",
+    "detected_at": "2026-12-25 04:30:47",
+    "ai_summary": null
+  },
+  {
     "title": "宇宙データセンター「市場が形成される」　AMDの宇宙半導体担当、課題も",
     "link": "https://xtech.nikkei.com/atcl/nxt/column/18/03838/121000001/",
     "published": "",
