@@ -1,5 +1,49 @@
 [
   {
+    "title": "データセンター周辺住民が開発事業者を提訴　東京・昭島で、全国初か",
+    "link": "http://www.asahi.com/articles/ASVDT3CQVVDTOXIE02CM.html?ref=rss",
+    "published": "",
+    "keywords": [
+      "データセンター"
+    ],
+    "source": "朝日新聞",
+    "detected_at": "2026-12-25 18:35:23",
+    "ai_summary": null
+  },
+  {
+    "title": "OpenAIが未公開だった7つの社内限定AIモデルを追加して総合能力指標「ECI」を更新、能力スコアが年間22ポイントも急上昇していることが明らかに",
+    "link": "https://gigazine.net/news/20261225-openai-eci/",
+    "published": "Fri, 25 Dec 2026 18:25:00 +0900",
+    "keywords": [
+      "AIモデル"
+    ],
+    "source": "GIGAZINE",
+    "detected_at": "2026-12-25 18:35:23",
+    "ai_summary": null
+  },
+  {
+    "title": "中国製AIモデル「Hy4.1-flash」が無償公開される、GGUF版が同時公開されローカル実行も可能",
+    "link": "https://gigazine.net/news/20261225-tencent-hy4-1-flash/",
+    "published": "Fri, 25 Dec 2026 18:10:00 +0900",
+    "keywords": [
+      "AIモデル"
+    ],
+    "source": "GIGAZINE",
+    "detected_at": "2026-12-25 18:35:23",
+    "ai_summary": null
+  },
+  {
+    "title": "日本語特化のAIモデル「GPT-OSS Swallow 20B RL v0.2」が登場、gpt-oss-20bベースでツール使用能力やエージェント性能を強化",
+    "link": "https://gigazine.net/news/20261225-gptoss-swallow-v02-japanese-ai/",
+    "published": "Fri, 25 Dec 2026 15:30:00 +0900",
+    "keywords": [
+      "AIモデル"
+    ],
+    "source": "GIGAZINE",
+    "detected_at": "2026-12-25 18:35:23",
+    "ai_summary": null
+  },
+  {
     "title": "国産AIモデル「LLM-jp-4.2」の8Bモデルが無償公開される、同等規模で最高クラスの性能＆GGUF版も同時公開で気軽に試せる",
     "link": "https://gigazine.net/news/20261225-llm-jp-4-2/",
     "published": "Fri, 25 Dec 2026 12:49:00 +0900",
