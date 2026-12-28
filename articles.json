@@ -1,5 +1,27 @@
 [
   {
+    "title": "Variable-Granularity HBM For More Efficient LLM Decoding (SNU)",
+    "link": "https://semiengineering.com/variable-granularity-hbm-for-more-efficient-llm-decoding-snu/",
+    "published": "Mon, 28 Dec 2026 21:46:35 +0000",
+    "keywords": [
+      "HBM"
+    ],
+    "source": "Semiconductor Engineering",
+    "detected_at": "2026-12-28 22:14:27",
+    "ai_summary": null
+  },
+  {
+    "title": "The Top 5 Semiconductor Stories of 2026",
+    "link": "https://spectrum.ieee.org/top-semiconductor-news-2026",
+    "published": "Mon, 28 Dec 2026 14:00:02 +0000",
+    "keywords": [
+      "HBM"
+    ],
+    "source": "IEEE Spectrum",
+    "detected_at": "2026-12-28 22:14:28",
+    "ai_summary": null
+  },
+  {
     "title": "DeepSeekなどの格安オープンモデルに脅かされるAnthropicがロビー活動によるAI規制で競争を封じようとしているとの指摘",
     "link": "https://gigazine.net/news/20261228-deepseek-is-crushing-anthropic/",
     "published": "Mon, 28 Dec 2026 07:00:00 +0900",
