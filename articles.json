@@ -1,5 +1,27 @@
 [
   {
+    "title": "無料でGemini NotebookLM風のノート環境を好きなAIモデルでローカルに構築できるオープンソースツール「Open Notebook」",
+    "link": "https://gigazine.net/news/20261230-open-notebook/",
+    "published": "Wed, 30 Dec 2026 23:00:00 +0900",
+    "keywords": [
+      "AIモデル"
+    ],
+    "source": "GIGAZINE",
+    "detected_at": "2026-12-30 19:17:48",
+    "ai_summary": null
+  },
+  {
+    "title": "Googleが不正アクセスを受けて「Gemini 4 Hydrogen」と「Gemini 4 Carbon」のコードが流出",
+    "link": "https://gigazine.net/news/20261230-google-gemini-attack/",
+    "published": "Wed, 30 Dec 2026 16:35:00 +0900",
+    "keywords": [
+      "AIモデル"
+    ],
+    "source": "GIGAZINE",
+    "detected_at": "2026-12-30 19:17:48",
+    "ai_summary": null
+  },
+  {
     "title": "Googleにサイバー攻撃　主力AIモデル「Gemini 4」2種のコードが流出",
     "link": "https://www.itmedia.co.jp/news/article/2612/30/2000004477/",
     "published": "Wed, 30 Dec 2026 07:29:31 +0900",
