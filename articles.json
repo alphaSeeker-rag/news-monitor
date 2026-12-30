@@ -1,5 +1,38 @@
 [
   {
+    "title": "Googleにサイバー攻撃　主力AIモデル「Gemini 4」2種のコードが流出",
+    "link": "https://www.itmedia.co.jp/news/article/2612/30/2000004477/",
+    "published": "Wed, 30 Dec 2026 07:29:31 +0900",
+    "keywords": [
+      "AIモデル"
+    ],
+    "source": "ITmedia NEWS 最新記事一覧",
+    "detected_at": "2026-12-30 01:46:29",
+    "ai_summary": null
+  },
+  {
+    "title": "一部のオープンウェイトAIのダウンロードに氏名や電話番号の登録を義務付ける「TRACE法案」に反対の声",
+    "link": "https://gigazine.net/news/20261230-trace-act-open-ai-models/",
+    "published": "Wed, 30 Dec 2026 10:00:00 +0900",
+    "keywords": [
+      "AIモデル"
+    ],
+    "source": "GIGAZINE",
+    "detected_at": "2026-12-30 01:46:29",
+    "ai_summary": null
+  },
+  {
+    "title": "スイッチ内も光化　省電力でAI加速",
+    "link": "https://xtech.nikkei.com/atcl/nxt/mag/nnw/18/121700264/121700004/",
+    "published": "",
+    "keywords": [
+      "データセンター"
+    ],
+    "source": "全記事新着 - 日経クロステック",
+    "detected_at": "2026-12-30 01:46:36",
+    "ai_summary": null
+  },
+  {
     "title": "無料で複数のAIエージェントをローカルPCでチームとして動かせる「OpenBot」、さまざまなAIモデルと接続できセルフホストにも対応",
     "link": "https://gigazine.net/news/20261229-openbot/",
     "published": "Tue, 29 Dec 2026 23:00:00 +0900",
